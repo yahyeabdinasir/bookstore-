@@ -1,0 +1,73 @@
+# ────────────────
+# Node.js deps
+# ────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# ────────────────
+# Next.js (frontend)
+# ────────────────
+.next/
+out/
+dist/
+next-env.d.ts
+
+# ────────────────
+# Express (backend)
+# ────────────────
+backend/node_modules/
+backend/build/
+backend/uploads/
+backend/tmp/
+backend/public/uploads/
+backend/coverage/
+*.lcov
+
+# ────────────────
+# Environment Files
+# ────────────────
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+backend/.env
+
+# ────────────────
+# Logs
+# ────────────────
+logs
+*.log
+*.log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ────────────────
+# System / OS
+# ────────────────
+.DS_Store
+Thumbs.db
+
+# ────────────────
+# Editors / IDEs
+# ────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ────────────────
+# Miscellaneous
+# ────────────────
+*.tsbuildinfo
+.cache/
+.parcel-cache/
+.vercel/
